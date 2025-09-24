@@ -1,0 +1,170 @@
+:root {
+  --bg: #292828;
+  --text: #0c0c0c;
+  --search-bg: #f0f2f5;
+  --icon-bg: #e4e6eb;
+  --icon-hover: #d8dadf;
+  --active: #e6ebf1;
+}
+
+body.dark-mode {
+  --bg: #f9fafa;
+  --text: #e4e6eb;
+  --search-bg: #3a3b3c;
+  --icon-bg: #3a3b3c;
+  --icon-hover: #4e4f50;
+  --active: #292828;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+.fb-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg);
+  padding: 8px 16px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  min-width:100%;
+  min-height: 7vh;
+  z-index: 1000;
+}
+
+.fb-left {
+  display: flex;
+  align-items: center;
+}
+
+
+.logo img {
+  margin: 1px;
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+  background: linear-gradient(90deg, var(--accent), #7c3aed);
+  border-radius: 50%;
+  padding: 2px;
+  box-shadow: inset 20px -12px 25px rgb(8, 221, 157);
+  zoom: 2;
+}
+
+
+.fb-search {
+  background-color: var(--search-bg);
+  padding: 5px 10px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+}
+
+.fb-search i {
+  color: rgb(14, 173, 236);
+  margin-right: 5px;
+}
+
+.fb-search input {
+  border: none;
+  background: transparent;
+  outline: none;
+  color: var(--text);
+}
+
+.fb-center {
+  display: flex;
+   padding-left: 2%;
+  gap: 20px;
+  zoom: 2;
+  
+}
+
+.nav-icon {
+  font-size: 22px;
+  color: gray;
+  cursor: pointer;
+}
+
+.nav-icon.active,
+.nav-icon:hover {
+  color: var(--active);
+}
+
+.fb-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /*padding: 50px;*/
+  padding-left: 3%;
+   zoom: 2;
+}
+
+.fb-icon {
+  background-color: var(--icon-bg);
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fb-icon:hover {
+  background-color: var(--icon-hover);
+}
+
+.profile {
+  background-color: var(--active);
+  color: white;
+  font-weight: bold;
+}
+
+.dark-mode-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text);
+  font-size: 18px;
+  margin-left: 5px;
+}
+
+.dark-mode-toggle:hover {
+  color: var(--active);
+}
+
+/* 🔁 RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+  .fb-search input {
+    display: none;
+  }
+
+  .fb-center {
+    display: none;
+  }
+
+  .fb-header {
+    flex-wrap: wrap;
+  }
+
+  .fb-left,
+  .fb-right {
+    flex: 1 1 100%;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+
+  .fb-left {
+    order: 1;
+  }
+
+  .fb-right {
+    order: 2;
+  }
+}
+
+

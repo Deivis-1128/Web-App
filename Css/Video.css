@@ -1,0 +1,65 @@
+    
+
+    body {
+        
+        overflow-x: hidden;
+    }
+
+    .scrolling-container {
+        background-color:transparent;
+        position: relative;
+        margin-top: 9vh;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        flex-direction: center;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        align-items: center;
+        min-height: auto;
+        margin: 1;
+        padding: 0px;
+    }
+
+    .scrolling-card {
+        flex:  0 0 auto;
+        border: solid 2px rgb(39, 38, 38);
+        border-radius: 10px;
+        margin: 15px;
+        width: 290px;
+        height: 500px;
+        text-align: center;
+        justify-content: center;
+         transition: transform 0.3s ease;
+         cursor: pointer;
+    }
+
+ 
+
+    .scrolling-card .vd video {
+       
+        width: 290px;
+        height: 500px;
+        background-size: cover;
+        background-position: center center;
+        object-fit: cover;
+        justify-content: center;
+        align-items: center;
+        border-radius: 5px;  
+    }
+    .scrolling-card .vd:hover{
+ transform: scale(1.1);
+ box-shadow: #d40b0b;
+  
+    }
+
+    .scrolling-container::-webkit-scrollbar {
+        display: none;
+    }
+
+
+    .footer {
+        width: 100% !important;
+        height: auto !important;
+    }

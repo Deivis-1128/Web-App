@@ -1,0 +1,270 @@
+  /**{
+     margin: 0;
+     padding: 0;
+    box-sizing: border-box;
+  }*/
+
+  .galeria {
+    background-color: transparent;
+    position: relative;
+    margin-top: 9vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex-direction: center;
+    justify-content: center;
+    align-items: center;
+    min-height: auto;
+    gap: 0px 0px;
+    padding: 3% 0;
+  }
+
+  /* Estilo de las imágenes */
+
+  .galeria .foto {
+    margin: 15px;
+    padding: 0;
+    background-color: transparent;
+    width: 290px;
+    height: 500px;
+    border-radius: 10px;
+
+
+  }
+
+
+  .galeria img {
+    width: 290px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 14px 19px rgb(52, 77, 219);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+
+  /* Efecto al pasar el mouse */
+  .galeria img:hover {
+    transform: scale(1.05);
+  }
+
+  /*galeria*/
+
+
+  #trj {
+    background-color: #9967e9;
+  }
+
+  h1 {
+    position: relative;
+    padding: 50px;
+    color: #f1eeee;
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+
+
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 10vh;
+    padding: 10px;
+    margin-top: 10dvh;
+
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 1100px;
+  }
+
+
+  .card {
+    position: relative;
+    padding: 20px;
+    background: #1a1a1a;
+    border-radius: 40px;
+    color: #fff;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+  }
+
+  /* Bordes animados */
+  .card::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #ff00cc, #3333ff, #00ffcc, #ff9900);
+    background-size: 300% 300%;
+    z-index: -1;
+    filter: blur(8px);
+    animation: borderMove 6s linear infinite;
+  }
+
+  .card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    font-size: 1rem;
+    opacity: 0.8;
+  }
+
+  @keyframes borderMove {
+    0% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  /* Responsividad */
+  @media (max-width: 768px) {
+    .card h2 {
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+    }
+  }
+
+
+
+
+
+
+  /*boredes multiclor**/
+  *#final {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(236, 230, 230);
+    height: 50dvh;
+    background-color: transparent;
+
+  }
+
+  #final h2 {
+
+    font-size: 9vw;
+  }
+
+
+  .brd {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: auto;
+    background: transparent;
+    color: #a2a5b3;
+    align-content: center;
+    margin: 0;
+    padding: 0;
+    font-family: Sans-Serif;
+    box-sizing: border-box;
+    overflow: hidden;
+    z-index: -1;
+
+
+  }
+
+  .cards h1 {
+    color: white;
+    font-size: 2.5em;
+  }
+
+  .cards p {
+    color: #dbbcce;
+    font-size: 2em;
+  }
+
+  .cards {
+    margin: 10px;
+    padding: 0;
+    width: 300px;
+    height: 600px;
+    background: #5b6570;
+    text-align: center;
+    border-radius: 80px 0px 80px 0px;
+    position: relative;
+
+
+  }
+
+  @property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+  }
+
+  .cards::after,
+  .cards::before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-image: conic-gradient(from var(--angle), #ff4545, #00ff99, #006aff, #ff0095, #ff4545);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    z-index: -1;
+    padding: 3px;
+    border-radius: 80px 0px 80px 0px;
+    animation: 3s spin linear infinite;
+  }
+
+  .cards::before {
+    filter: blur(1.5rem);
+    opacity: 0.5;
+  }
+
+  @keyframes spin {
+    from {
+      --angle: 0deg;
+    }
+
+    to {
+      --angle: 360deg;
+    }
+  }
+
+  /*boredes multiclor**/
+  .au {
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    top: 0;
+    border-radius: 10px;
+
+  }
+
+  .footer {
+    width: 100% !important;
+    height: auto !important;
+  }

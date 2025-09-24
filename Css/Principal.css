@@ -1,0 +1,389 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h2 {
+    font-size: 2.7em;
+}
+
+
+p {
+    font-size: 1.25em;
+}
+
+
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.color-acento {
+    color: blueviolet;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #111;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* Banner */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Video de fondo */
+.banner video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Overlay oscuro */
+.banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+/* Contenido encima */
+.banner-content {
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.banner-content h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.banner-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .banner-content h1 {
+        font-size: 2rem;
+    }
+
+    .banner-content p {
+        font-size: 1rem;
+    }
+}
+
+/* Imagen de fallback para móviles */
+@media (max-width: 600px) {
+    .banner video {
+        display: none;
+    }
+
+    .banner {
+        background: url("https://www.w3schools.com/howto/img_snow.jpg") center/cover no-repeat;
+ 
+    }
+}
+
+
+#Msj_1 .container {
+    text-align: center;
+    padding: 150px 12px;
+}
+
+/*boredes multiclor**/
+*#final {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: transparent;
+    color: white;
+}
+
+#final h2 {
+    font-size: 9vw;
+}
+
+
+.brd {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: auto;
+    background: transparent;
+    color: #a2a5b3;
+    align-content: center;
+    margin: 10px;
+    padding: 10px;
+    font-family: Sans-Serif;
+    box-sizing: border-box;
+    overflow: hidden;
+    height: 50vh;
+    z-index: -1;
+   
+}
+
+.card h1 {
+    color: white;
+    font-size: 2.5em;
+    margin-top: 20%;
+}
+
+.card p {
+    color: #dbbcce;
+    font-size: 2em;
+    margin-top: 20%;
+
+}
+
+.card {
+    margin: 0px;
+    padding: 0px;
+    width: 420px;
+    top: -100px;
+    height: 600px;
+    background: #5b6570;
+    align-items: center;
+    border-radius: 80px 0px 80px 0px;
+    position: relative;
+    margin-top: 100%;
+}
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.card::after,
+.card::before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-image: conic-gradient(from var(--angle), #ff4545, #00ff99, #006aff, #ff0095, #ff4545);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    z-index: -1;
+    padding: 3px;
+    border-radius: 80px 0px 80px 0px;
+    animation: 3s spin linear infinite;
+}
+
+.card::before {
+    filter: blur(1.5rem);
+    opacity: 0.5;
+}
+
+@keyframes spin {
+    from {
+        --angle: 0deg;
+    }
+
+    to {
+        --angle: 360deg;
+    }
+}
+
+@media (min-width:1080px){
+*#final {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: transparent;
+    color: white;
+}
+
+    .brd {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    min-height: auto;
+    /*background: rgba(31, 9, 228, 0);*/
+    color: #8f0404;
+    align-content: center;
+    margin: 10px;
+    padding: 10px;
+    font-family: Sans-Serif;
+    box-sizing: border-box;
+    overflow: hidden;
+    height: 150vh;
+    z-index: -1;
+   
+}
+
+
+.card {
+    margin: 0px;
+    padding: 0px;
+    width: 420px;
+    top: -170px;
+    height: 600px;
+    background: #5b6570;
+    align-items: center;
+    border-radius: 80px 0px 80px 0px;
+    position: relative;
+    margin-top: 100%;
+}
+
+}
+
+/*boredes multiclor**/
+
+
+
+
+
+
+#Msj_1 .container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#Msj_1 .texto {
+    width: 50%;
+    max-width: 600px;
+    text-align: initial;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: #00ff99;
+    /*font-weight: bold;*/
+
+}
+
+#Msj_1 .texto h2 {
+    color: rgb(0, 0, 0);
+
+}
+
+#Msj_1 p {
+    margin-top: 0px;
+    font-size: 2em;
+}
+
+
+#Msj_1 .img-container img{
+    background-size: cover;
+    background-position: center center;
+    height: 720px;
+    width: 420px;
+}
+
+
+#caracteristicas .img-container img {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin-left: 50%;
+    height: 720px;
+    width: 420px;
+    background-size: 420px 720px;
+}
+
+
+
+#caracteristicas .container {
+    text-align: center;
+    display: flex;
+    padding: 150px 12px;
+    min-height: 50vh;
+}
+
+#caracteristicas h1 {
+    margin-top: 0px;
+    margin-left: 0px;
+
+}
+
+#caracteristicas p {
+    font-size: 2em;
+}
+
+#caracteristicas .tex {
+    position: relative;
+    top: 100px;
+    color: #00ff99;
+    width: 50%;
+    height: 500px;
+    max-width: 600px;
+    padding-left: 80px;
+    display: flex;
+    background-position: calc(100vw - 500px) 120px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+
+
+@media (min-width:1080px) {
+  #caracteristicas .container {
+    text-align: center;
+    display: flex;
+    padding: 150px 12px;
+    min-height: 170vh;
+}
+
+#caracteristicas .img-container img {
+    position: absolute;
+    /* background:url("/Fv/Fd6.jpg");*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    margin-left: 50%;
+    height: 720px;
+    width: 420px;
+
+}
+
+
+  }
+
+
+.footer {
+    width: 100% !important;
+    height: auto !important;
+}
